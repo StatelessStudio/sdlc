@@ -1,4 +1,4 @@
-# {{project-name}} - Readme
+# sdlc - Readme
 
 ## Contributing & Development
 

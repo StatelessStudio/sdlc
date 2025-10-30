@@ -1,10 +1,10 @@
 {
-	"name": "{{project-name}}",
+	"name": "sdlc",
 	"version": "1.0.0",
-	"description": "{{project-name}}",
+	"description": "sdlc",
 	"private": "true",
 	"bin": {
-		"{{project-name}}": "./bin/index.js"
+		"sdlc": "./bin/index.js"
 	},
 	"typescript-template": {
 		"base": "1.0.1",
@@ -45,14 +45,14 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/{{project-org}}/{{project-name}}.git"
+		"url": "git+https://github.com/sdlc/sdlc.git"
 	},
-	"author": "{{project-org}}",
+	"author": "sdlc",
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/{{project-org}}/{{project-name}}/issues"
+		"url": "https://github.com/sdlc/sdlc/issues"
 	},
-	"homepage": "https://github.com/{{project-org}}/{{project-name}}#readme",
+	"homepage": "https://github.com/sdlc/sdlc#readme",
 	"keywords": [],
 	"dependencies": {
 		"ts-commands": "^2.0.0"
