@@ -1,8 +1,6 @@
 import 'jasmine';
-import * as index from '../../src';
+import { TestUtils } from '../utilities';
 
-describe('sdlc', () => {
-	it('exports a', () => {
-		expect(index.a).toBeTrue();
-	});
+beforeAll(async () => {
+	await TestUtils.cleanupTestDirectories();
 });

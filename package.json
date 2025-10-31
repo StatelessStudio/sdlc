@@ -25,6 +25,10 @@
 		"script": "ts-node scripts",
 		"publish": "npm run script -- publish"
 	},
+	"dependencies": {
+		"ts-commands": "^2.0.3",
+		"ts-import-ts": "^1.1.1"
+	},
 	"devDependencies": {
 		"@istanbuljs/nyc-config-typescript": "^1.0.2",
 		"@types/jasmine": "^5.1.4",
@@ -36,6 +40,7 @@
 		"prettier": "^3.3.2",
 		"prettier-eslint": "^16.3.0",
 		"prettier-eslint-cli": "^8.0.1",
+		"ts-jasmine-spies": "^1.0.0",
 		"ts-node": "^10.9.2",
 		"ts-packager": "^1.1.0",
 		"ts-script": "^1.0.0",
@@ -53,8 +58,5 @@
 		"url": "https://github.com/sdlc/sdlc/issues"
 	},
 	"homepage": "https://github.com/sdlc/sdlc#readme",
-	"keywords": [],
-	"dependencies": {
-		"ts-commands": "^2.0.0"
-	}
+	"keywords": []
 }

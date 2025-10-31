@@ -22,7 +22,7 @@
 		"types": ["node"],
 		"lib": ["ES2022"]
 	},
-	"exclude": ["./dist/"],
+	"exclude": ["./dist/", "./test/fs/"],
 	"include": [
 		"./bin/",
 		"./examples/",
