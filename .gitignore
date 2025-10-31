@@ -47,3 +47,5 @@ dist/
 
 # Environment Variables
 .env
+
+test/fs/
