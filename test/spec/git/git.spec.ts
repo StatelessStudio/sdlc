@@ -10,7 +10,7 @@ describe('git', () => {
 		await expectAsync(
 			git('invalidcmd', [], { cwd: testDir })
 		).toBeRejectedWithError(
-			'Git command failed with code 1: git: \'invalidcmd\' ' +
+			'git invalidcmd failed (exit code: 1): git: \'invalidcmd\' ' +
 				'is not a git command. See \'git --help\'.\n'
 		);
 	});

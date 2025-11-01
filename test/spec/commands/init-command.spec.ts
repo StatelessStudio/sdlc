@@ -52,6 +52,21 @@ describe('InitCommand', () => {
 
 			// Verify console output
 			expect(mockConsole.stdout).toEqual('');
+
+			// Verify package.json was created and sdlc dependency added
+			const packageJsonPath = testDir + '/package.json';
+			const packageJsonExists =
+				await TestUtils.assertExists(packageJsonPath);
+			expect(packageJsonExists).toBe(true);
+
+			const packageJsonContent = JSON.parse(
+				await TestUtils.getFileContent(packageJsonPath)
+			);
+			expect(packageJsonContent.devDependencies).toBeDefined();
+			expect(packageJsonContent.devDependencies['sdlc']).toBeDefined();
+			expect(packageJsonContent.devDependencies['sdlc']).toMatch(
+				/^\^\d+\.\d+\.\d+$/
+			);
 		});
 	});
 
